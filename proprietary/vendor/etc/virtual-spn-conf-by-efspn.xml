@@ -11,6 +11,7 @@
 <virtualSpnOverride mccmncspn="20416Tele2 NL" name="Tele2 NL"/>
 <virtualSpnOverride mccmncspn="20416Odido" name="Odido"/>
 <virtualSpnOverride mccmncspn="20404CNT" name="CNT"/>
+<virtualSpnOverride mccmncspn="20601mobicom" name="mobicom"/>
 <virtualSpnOverride mccmncspn="20606LycaMobile" name="LycaMobile"/>
 <virtualSpnOverride mccmncspn="20610LYCAMOBILE" name="LYCAMOBILE"/>
 <virtualSpnOverride mccmncspn="20620Ortel BE" name="Ortel"/>
@@ -79,6 +80,7 @@
 <virtualSpnOverride mccmncspn="25020SberMobile" name="SberMobile"/>
 <virtualSpnOverride mccmncspn="25020TTK" name="TTK"/>
 <virtualSpnOverride mccmncspn="25020t2" name="t2"/>
+<virtualSpnOverride mccmncspn="25020T2" name="T2"/>
 <virtualSpnOverride mccmncspn="26006Mobile Vikings" name="Mobile Vikings"/>
 <virtualSpnOverride mccmncspn="26201congstar" name="Telekom.de"/>
 <virtualSpnOverride mccmncspn="26202mobilcom-debitel" name="mobilcom-debitel"/>
@@ -144,6 +146,7 @@
 <virtualSpnOverride mccmncspn="41405U9" name="U9"/>
 <virtualSpnOverride mccmncspn="41405Ooredoo" name="U9"/>
 <virtualSpnOverride mccmncspn="41866Fastlink" name="Fastlink"/>
+<virtualSpnOverride mccmncspn="42202Renna Mobile" name="Renna Mobile"/>
 <virtualSpnOverride mccmncspn="42402swyp" name="swyp"/>
 <virtualSpnOverride mccmncspn="42402five" name="five"/>
 <virtualSpnOverride mccmncspn="42501012 Mobile" name="012 Mobile"/>
